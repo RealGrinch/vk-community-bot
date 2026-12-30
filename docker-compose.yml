@@ -1,0 +1,13 @@
+services:
+  bot:
+    build: .
+    container_name: vk-community-bot
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped
+    environment:
+      DATABASE_PATH: /app/data/bot.db
+      LOG_FILE: /app/logs/bot.log
