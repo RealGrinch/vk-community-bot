@@ -2,7 +2,7 @@
 
 **Русский** · [English](README.en.md)
 
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![CI](https://github.com/TonyGrey13/vk-community-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/TonyGrey13/vk-community-bot/actions/workflows/ci.yml)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![CI](https://github.com/RealGrinch/vk-community-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/RealGrinch/vk-community-bot/actions/workflows/ci.yml)
 
 Демонстрационный проект на тестовых данных. Адаптирую под ваши задачи.
 
@@ -50,7 +50,7 @@ flowchart TD
 Нужен Python 3.11+ или Docker.
 
 ```bash
-git clone https://github.com/TonyGrey13/vk-community-bot.git
+git clone https://github.com/RealGrinch/vk-community-bot.git
 cd vk-community-bot
 python -m venv .venv
 ```
